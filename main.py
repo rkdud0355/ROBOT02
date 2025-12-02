@@ -207,7 +207,7 @@ for _ in range(2):
         wait(10)
         robot.striagt(20)
 
-    # mini_start 도착
+    # mini_start 도착g
 #블루 RGB로 바꾸기
 #바닥도 reflection 바꾸기(검정 파랑또는 파랑 흰색이랑 오해하는중)
 #맨해튼
