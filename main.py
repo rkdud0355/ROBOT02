@@ -76,24 +76,24 @@ def right_test(b):
                 b_m+=1
                 break
             else:
-                if ultra_sensor.distance() < 40:
-                    robot.stop()
-                    robot.straight(50)
-                    grab_object()
-                    wait(500)
-                    robot.turn(180)
-                    wait(1000)
-                    left_test(b_m)
-                    print(b_m)
-                    wait(10)
-                    found=True
-                    break
+                # if ultra_sensor.distance() < 40:
+                #     robot.stop()
+                #     robot.straight(50)
+                #     grab_object()
+                #     wait(500)
+                #     robot.turn(180)
+                #     wait(1000)
+                #     left_test(b_m)
+                #     print(b_m)
+                #     wait(10)
+                #     found=True
+                #     break
                 error = left_reflection - threshold
                 turn_rate = kp*error
                 robot.drive(speed, turn_rate)
             wait(10)
-        if found==True:
-            break
+        # if found==True:
+        #     break
         else:
             while True:
                 left_reflection = left_sensor.reflection()
